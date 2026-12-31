@@ -88,6 +88,9 @@ When it is time for Salah, the reminder stays present until you make a conscious
 ### 🔊 Adhan and reminder sounds
 
 - Built-in Adhan at prayer time
+- Different Athan choices for Fajr, Jumu'ah, Dhuhr, Asr, Maghrib, and Isha
+- Import your own Athan audio or rotate through a folder of recordings
+- Optional Bismillah audio on login, unlock, on a schedule, or at random intervals
 - Turn the Adhan on or off for each prayer
 - Choose separate Adhan and reminder volumes
 - Select from multiple reminder sounds
@@ -106,14 +109,16 @@ Need more than a small notification? Enable Prayer Lock for a focused reminder t
 
 ### 🗓️ Complete prayer timetable
 
-- Accurate prayer times based on your location
+- Prayer times follow your selected location's timezone and daylight-saving rules, with an optional manual timezone override
+- Save multiple locations and switch between them quickly
+- Adjust individual prayer times to match your local masjid or observed schedule
 - Fajr, Sunrise, Dhuhr, Asr, Maghrib, and Isha
 - Current prayer and next prayer countdown
 - Daily, monthly, and yearly views
 - View prayer times for another date
 - Multiple calculation methods
 - Shafi and Hanafi Asr options
-- High-latitude support
+- Clearer handling for long summer and winter days in high-latitude cities
 - Tahajjud and Ishraq/Duha times
 - Clear guidance for forbidden prayer times
 
@@ -124,6 +129,12 @@ Need more than a small notification? Enable Prayer Lock for a focused reminder t
 - Live Ramadan countdowns
 - Hijri date with adjustable date correction
 - Islamic calendar and important events
+
+### 🕌 Prayer tracker
+
+- A simple, private prayer tracker with daily checkmarks and a weekly view
+- Monthly history, statistics, and progress highlights
+- Prayer completion and correction history stays on your device
 
 ### 🧭 Qibla, Duas, and daily inspiration
 
@@ -140,6 +151,8 @@ Need more than a small notification? Enable Prayer Lock for a focused reminder t
 - Optional start with Windows
 - Start minimized or minimize to tray
 - Light and dark themes
+- Interface languages including Bengali, Arabic, Urdu, Indonesian, and Simplified Chinese
+- Right-to-left layout support for Arabic and Urdu
 - Compact and full layouts
 - Remembers your window position
 - Backup and restore your settings
@@ -163,32 +176,20 @@ We're building this carefully rather than chasing every shiny feature. The first
 
 This is our current thinking, not a release-date promise. Features may move as we learn from real use.
 
-### First: times you can trust
+### Next: your iqamah setup
 
-- Prayer times follow your chosen city's timezone and daylight-saving rules, even if your computer is set to another timezone
-- Choose to follow your selected city or your computer's timezone
-- Adjust individual prayer times so they match your local masjid or observed schedule
-- Clearer handling for long summer and winter days in high-latitude cities
-- Save your own locations and find cities more easily by country
-
-### Then: your athan and iqamah setup
-
-- Different athan choices for Fajr, Jumu'ah, and each prayer
 - Iqamah after athan or at a fixed local time
-- Import your own athan audio
-- Rotate through a folder of athan files
 - See iqamah in the countdown and fullscreen prayer view
 
 ### Later: building the habit
 
-- A simple, private prayer tracker with checkmarks and a weekly view
 - Complete offline Riyad us-Saliheen library with search, bookmarks, and chapter navigation
-- Follow your system theme, better Arabic/RTL support, and more Islamic content
+- Follow your system theme
+- Expand the offline Islamic content library
 
 ### Still thinking about
 
 - Side-by-side Hijri and Gregorian calendar view
-- Optional Bismillah audio when the app starts
 - macOS and Linux builds with proper signing
 
 ### 🤝 Help shape Salaah Time
