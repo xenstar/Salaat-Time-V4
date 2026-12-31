@@ -110,7 +110,7 @@ Need more than a small notification? Enable Prayer Lock for a focused reminder t
 ### 🗓️ Complete prayer timetable
 
 - Prayer times follow your selected location's timezone and daylight-saving rules, with an optional manual timezone override
-- Save multiple locations and switch between them quickly
+- Find cities by country, save multiple locations, and switch between them quickly
 - Adjust individual prayer times to match your local masjid or observed schedule
 - Fajr, Sunrise, Dhuhr, Asr, Maghrib, and Isha
 - Current prayer and next prayer countdown
